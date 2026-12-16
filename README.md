@@ -5,18 +5,18 @@
   <img src="./assets/profile-desktop.svg" alt="Jonathan Bamberger. Machine learning and explainable AI for clinical prediction and medical LLMs." width="1080">
 </picture>
 
-<p align="center"><a href="https://github.com/IDM-UKGM"><img width="24%" src="./assets/link0.svg" alt="IDM Marburg – Research group"></a> <a href="https://www.linkedin.com/in/jonathan-bamberger-57ba33454/"><img width="24%" src="./assets/link1.svg" alt="LinkedIn – Professional profile"></a> <a href="https://orcid.org/0009-0002-2160-6418"><img width="24%" src="./assets/link2.svg" alt="ORCID – Research record"></a> <a href="https://www.researchgate.net/profile/Jonathan-Bamberger"><img width="24%" src="./assets/link3.svg" alt="ResearchGate – Publications"></a></p>
+<p align="center"><a href="https://github.com/IDM-UKGM"><img width="24%" src="./assets/link0.svg" alt="IDM Marburg: Research group"></a> <a href="https://www.linkedin.com/in/jonathan-bamberger-57ba33454/"><img width="24%" src="./assets/link1.svg" alt="LinkedIn: Professional profile"></a> <a href="https://orcid.org/0009-0002-2160-6418"><img width="24%" src="./assets/link2.svg" alt="ORCID: Research record"></a> <a href="https://www.researchgate.net/profile/Jonathan-Bamberger"><img width="24%" src="./assets/link3.svg" alt="ResearchGate: Publications"></a></p>
 
 <br>
 
 ## Timeline
 
 ```text
-now   ┌─ Research Assistant
+now   ┌─ Research Associate
       │  ├─ Institute of Digital Medicine, UKGM Marburg
       │  └─ Faculty of Health, Witten/Herdecke University
       │
-2026  ├─ M.Sc. Data Science, JLU Gießen          1.2
+2026  ├─ M.Sc. Data Science, JLU Gießen
       │  ├─ Clinical prediction models
       │  ├─ Explainable AI (SHAP, Grad-CAM++)
       │  └─ RAG and LLM evaluation
